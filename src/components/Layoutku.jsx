@@ -11,7 +11,7 @@ const navbar = (
   <Navbar
     logo={
       <>
-        <img src='https://cdn.elvxk.web.id/sjbot/botsobat.jpg' height={40} width={40} className='rounded-md' />
+        <img src='https://files.pradipta.dev/sjbot/botsobat.jpg' height={40} width={40} className='rounded-md' />
         <div className='flex flex-col justify-center ms-4 items-start'>
           <span style={{ fontWeight: 800 }}>
             SOBAT JAGOAN

@@ -8,7 +8,7 @@ export default function Home() {
       <div className="flex flex-col items-center justify-center gap-6 text-center max-w-lg">
         {/* Bot Image */}
         <img
-          src="https://cdn.elvxk.web.id/sjbot/botsobat.jpg"
+          src="https://files.pradipta.dev/sjbot/botsobat.jpg"
           height={160}
           width={160}
           className="rounded-full border-4 border-black dark:border-white"
